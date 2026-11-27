@@ -1,0 +1,11 @@
+# Build outputs
+build/
+out/
+*.o
+*.a
+*.so
+*.so.*
+# Python
+__pycache__/
+*.py[cod]
+*.pkg.tar.zst
